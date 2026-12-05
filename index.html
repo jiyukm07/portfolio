@@ -10,21 +10,16 @@
 </head>
 
 <body>
-    <!-- 헤더 (상단 메뉴바) -->
+    <!-- 헤더  -->
     <header class="navbar">
         <nav class="navbar-inner">
-            <!-- 로고 -->
             <div class="logo">MY PORTFOLIO</div>
-
-            <!-- 메뉴 목록 -->
             <ul class="menu" id="menu">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
-            <!-- 햄버거 버튼 -->
             <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
                 <span></span>
                 <span></span>
@@ -34,7 +29,7 @@
     </header>
 
     <main>
-        <!-- 첫 화면 (Hero) -->
+        <!-- 첫 화면 -->
         <section id="hero" class="hero">
             <h1>안녕하세요, <span id="typed"></span></h1>
             <p class="hero-text"> 프로 해커를 꿈꾸고 있습니다.</p>
@@ -42,7 +37,7 @@
             <div class="scroll-down">↓</div>
         </section>
 
-        <!-- 소개 (About) -->
+        <!-- 소개 -->
         <section id="about" class="sec" data-aos="fade-up">
             <h2 class="sec-title">About</h2>
             <div class="about-box">
@@ -56,7 +51,7 @@
             </div>
         </section>
 
-        <!-- 기술 (Skills) -->
+        <!-- 기술 -->
         <section id="skills" class="sec" data-aos="fade-up">
             <h2 class="sec-title">Skills</h2>
             <ul class="skills">
@@ -69,11 +64,10 @@
             </ul>
         </section>
 
-        <!-- 작품 (Projects) -->
+        <!-- 작품 -->
         <section id="projects" class="sec">
             <h2 class="sec-title" data-aos="fade-up">Projects</h2>
             <div class="cards" data-aos="fade-up">
-                <!-- 작품 1 -->
                 <div class="card" data-title="디지털 디톡스 확장 프로그램" data-tech="JavaScript / HTML / CSS / Chrome API"
                     data-img="./images/detox.png"
                     data-desc="SNS 사용 시간을 1분마다 측정해서 1단계 흑백, 2단계 이미지 블러 및 영상 0.5배속 고정, 3단계 화면 좌우반전·글리치·영상 정지 효과를 주는 크롬 확장 프로그램입니다.">
@@ -82,7 +76,6 @@
                     <p>SNS 사용 시간에 따라 단계별 방해 효과를 주는 크롬 확장 프로그램</p>
                 </div>
 
-                <!-- 작품 2 -->
                 <div class="card" data-title="마인크래프트 멀티 서버" data-tech="start.bat / 로컬 서버 / PC·모바일 연동"
                     data-img="./images/minecraft.png"
                     data-desc="웹 무료 호스팅의 대기 시간과 자동 종료가 답답해서 직접 구축한 서버입니다. start.bat을 실행해 터미널을 켜 두면 친구들이 PC와 모바일 어디서든 바로 접속할 수 있게 운영했습니다.">
@@ -91,7 +84,6 @@
                     <p>PC·모바일 친구들이 편하게 들어올 수 있게 직접 띄운 로컬 서버</p>
                 </div>
 
-                <!-- 작품 3 -->
                 <div class="card" data-title="사기 의심 쇼핑몰 실시간 확인 서비스 제안"
                     data-tech="서비스 기획 / 공공데이터 API / WHOIS / HTML 구조 비교" data-img=""
                     data-desc="신생 사기 쇼핑몰 피해를 줄이기 위해 기획한 브라우저 확장 프로그램 제안서입니다. 사업자 정보와 도메인 개설일 비교, 기존 사기몰 HTML 구조 유사도 분석, 무통장 입금 유도 문구 확인을 통해 결제 직전에 근거를 띄워주도록 설계했습니다.">
@@ -102,7 +94,7 @@
             </div>
         </section>
 
-        <!-- 연락처 (Contact) -->
+        <!-- 연락처 -->
         <section id="contact" class="sec" data-aos="fade-up">
             <h2 class="sec-title">Contact</h2>
             <div class="contact-box">
@@ -112,15 +104,13 @@
         </section>
     </main>
 
-    <!-- 푸터 -->
     <footer class="footer">
         <p>© 20261997 김지유</p>
     </footer>
 
-    <!-- 맨 위로 버튼 -->
     <button id="top-btn">↑</button>
 
-    <!-- 상세 모달 -->
+    <!-- 모달 -->
     <div class="overlay" id="modal">
         <div class="modal-box">
             <button class="close">✕</button>
@@ -131,10 +121,8 @@
         </div>
     </div>
 
-    <!-- 라이브러리 JS -->
     <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- 내 JS -->
     <script src="./js/script.js"></script>
 </body>
 
